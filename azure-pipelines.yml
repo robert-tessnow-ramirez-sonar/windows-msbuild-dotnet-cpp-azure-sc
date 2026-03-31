@@ -10,8 +10,8 @@ jobs:
     fetchDepth: 0 # Need blame information for SonarCloud
   - task: SonarCloudPrepare@1
     inputs:
-      SonarCloud: 'SonarCloud' # Name of the SonarCloud service connection you created
-      organization: 'sonarsource-cfamily-examples'
+      SonarCloud: 'memorable-service-connection' # Name of the SonarCloud service connection you created
+      organization: 'robert-org'
       scannerMode: 'MSBuild'
       configMode: 'manual'
       projectKey: 'hello-world-proj_hello-world-proj_2b1446e3-b31e-4d5a-9bd9-694e7ee7b8c8'
