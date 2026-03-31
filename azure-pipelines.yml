@@ -14,7 +14,7 @@ jobs:
       organization: 'sonarsource-cfamily-examples'
       scannerMode: 'MSBuild'
       configMode: 'manual'
-      projectKey: 'sonarsource-cfamily-examples_windows-msbuild-dotnet-cpp-azure-sc'
+      projectKey: 'hello-world-proj_hello-world-proj_2b1446e3-b31e-4d5a-9bd9-694e7ee7b8c8'
       extraProperties: |
         sonar.cfamily.compile-commands=$(Pipeline.Workspace)\build_wrapper_output_directory\compile_commands.json
   - pwsh: |
